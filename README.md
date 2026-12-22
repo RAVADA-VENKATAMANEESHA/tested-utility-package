@@ -36,7 +36,7 @@ tested-utility-package/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/RAVADA-VENKATAMANEESHA/tested-utility-package.git
 ```
 
 Navigate to the project folder:
